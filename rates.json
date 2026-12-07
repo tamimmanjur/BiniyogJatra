@@ -1,0 +1,1276 @@
+{
+ "version": 1,
+ "generated": "2026-12-06",
+ "settings": {
+  "tax": 0.1,
+  "staleDays": 30,
+  "mf": {
+   "low": 6,
+   "mid": 10,
+   "high": 13
+  },
+  "excise": [
+   [
+    400000,
+    0
+   ],
+   [
+    500000,
+    150
+   ],
+   [
+    1000000,
+    500
+   ],
+   [
+    5000000,
+    3000
+   ],
+   [
+    10000000,
+    5000
+   ],
+   [
+    20000000,
+    10000
+   ],
+   [
+    50000000,
+    20000
+   ],
+   [
+    null,
+    50000
+   ]
+  ],
+  "taxNote": {
+   "checked": "2026-12-07",
+   "text": "Source tax 10% with a TIN, 15% without. Excise duty on bank balances FY2026-27 (exempt up to Tk 4 lakh). Confirm with NBR."
+  }
+ },
+ "inflation": {
+  "value": 8.27,
+  "period": "2026-10",
+  "checked": "2026-12-06",
+  "official": false,
+  "srcName": "BBS figure for October 2026, as reported",
+  "url": "https://orthoneeti.com/rates/",
+  "status": "ok"
+ },
+ "products": {
+  "sp": {
+   "config": {
+    "low": [
+     9.74,
+     10.21,
+     10.72,
+     11.26,
+     11.83
+    ],
+    "high": [
+     9.72,
+     10.19,
+     10.7,
+     11.23,
+     11.8
+    ],
+    "slab": 750000,
+    "limit": 3000000
+   },
+   "providers": [
+    {
+     "id": "ns",
+     "name": "National Savings",
+     "short": "NS",
+     "logo": "",
+     "official": false,
+     "srcName": "Sanchayapatra profit calculator (third-party)",
+     "url": "https://www.checkprizebond.com/sanchayapatra-profit-calculator",
+     "extra": [
+      {
+       "name": "Daily Star report of the July-December 2026 notification",
+       "url": "https://www.thedailystar.net/business/news/govt-keeps-national-savings-rates-unchanged-jul-dec-4214081"
+      }
+     ],
+     "updated": "2026-07",
+     "checked": "2026-12-06",
+     "status": "ok",
+     "minLump": null,
+     "note": {
+      "en": "Tax: we use 10% on profit. Sources disagree (one says 5% on up to Tk 5 lakh, another 10%), so the lower-return 10% is used. Check the current rule.",
+      "bn": "কর: লাভের ওপর ১০% ধরা হয়েছে। সূত্রগুলো একমত নয় (একটিতে ৫ লাখ পর্যন্ত ৫%, অন্যটিতে ১০%), তাই কম লাভের ১০% ধরা হয়েছে। বর্তমান নিয়ম যাচাই করুন।"
+     }
+    }
+   ]
+  },
+  "fdr": {
+   "providers": [
+    {
+     "id": "ipdc",
+     "name": "IPDC",
+     "short": "IPDC",
+     "logo": "",
+     "official": true,
+     "srcName": "IPDC rate card for deposit products (PDF)",
+     "url": "https://ipdc.com/assets/ipdc/downloads/forms/retail-deposit-products-rates.pdf",
+     "updated": "2026-12",
+     "checked": "2026-12-06",
+     "status": "needs-check",
+     "reason": {
+      "en": "The rate card lists Classic and Extra Value rates (up to 7.95% for 12 months) without saying who qualifies for which. Classic is shown.",
+      "bn": "রেট কার্ডে ক্লাসিক ও এক্সট্রা ভ্যালু হার (১২ মাসে ৭.৯৫% পর্যন্ত) আছে, কারা কোনটি পাবেন তা লেখা নেই। এখানে ক্লাসিক হার দেখানো হয়েছে।"
+     },
+     "minLump": 50000,
+     "tenors": [
+      {
+       "months": 3,
+       "rates": [
+        6
+       ]
+      },
+      {
+       "months": 6,
+       "rates": [
+        6.15
+       ]
+      },
+      {
+       "months": 12,
+       "rates": [
+        6.25
+       ]
+      }
+     ]
+    },
+    {
+     "id": "brac",
+     "name": "BRAC Bank",
+     "short": "BRAC",
+     "logo": "",
+     "official": true,
+     "srcName": "BRAC Bank deposit interest rate, ALCO circular 2026/11 (PDF)",
+     "url": "https://brackweb.s3.ap-southeast-1.amazonaws.com/uploads/all/BRAC_Bank_Deposit_Interest_Rate_Effective_from_October_15,_20266acf796d088b7.pdf",
+     "updated": "2026-10",
+     "checked": "2026-12-06",
+     "status": "ok",
+     "minLump": 100000,
+     "bandEdges": [
+      10000000,
+      50000000
+     ],
+     "tenors": [
+      {
+       "months": 3,
+       "rates": [
+        6.75,
+        7.25,
+        7.25
+       ]
+      },
+      {
+       "months": 6,
+       "rates": [
+        7.25,
+        7.5,
+        7.5
+       ]
+      },
+      {
+       "months": 12,
+       "rates": [
+        7.5,
+        7.5,
+        7.5
+       ]
+      },
+      {
+       "months": 24,
+       "rates": [
+        7.5,
+        7.5,
+        7.5
+       ]
+      },
+      {
+       "months": 36,
+       "rates": [
+        7.5,
+        7.5,
+        7.5
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbbl",
+     "name": "Dutch-Bangla Bank",
+     "short": "DBBL",
+     "logo": "",
+     "official": true,
+     "srcName": "DBBL term deposit page",
+     "url": "https://www.dutchbanglabank.com/depositsadv/term-deposit.html",
+     "updated": null,
+     "checked": "2026-12-06",
+     "status": "ok",
+     "minLump": null,
+     "tenors": [
+      {
+       "months": 3,
+       "rates": [
+        7
+       ]
+      },
+      {
+       "months": 6,
+       "rates": [
+        7.1
+       ]
+      },
+      {
+       "months": 12,
+       "rates": [
+        7.2
+       ]
+      },
+      {
+       "months": 24,
+       "rates": [
+        7.2
+       ]
+      },
+      {
+       "months": 36,
+       "rates": [
+        7.2
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sebl",
+     "name": "Southeast Bank",
+     "short": "SEBL",
+     "logo": "",
+     "official": true,
+     "srcName": "Southeast Bank deposit rate list (PDF)",
+     "url": "https://www.southeastbank.com.bd/documents/deposit_rates/All_Deposit_list_of_SEBPLC.pdf",
+     "updated": "2026-09",
+     "checked": "2026-12-06",
+     "status": "ok",
+     "minLump": null,
+     "bandEdges": [
+      5000000,
+      15000000
+     ],
+     "tenors": [
+      {
+       "months": 1,
+       "rates": [
+        4,
+        4.25,
+        4.5
+       ]
+      },
+      {
+       "months": 2,
+       "rates": [
+        4.5,
+        4.75,
+        5
+       ]
+      },
+      {
+       "months": 3,
+       "rates": [
+        8,
+        8.25,
+        8.75
+       ]
+      },
+      {
+       "months": 6,
+       "rates": [
+        8,
+        8.25,
+        8.75
+       ]
+      },
+      {
+       "months": 12,
+       "rates": [
+        8.25,
+        8.5,
+        9
+       ]
+      },
+      {
+       "months": 18,
+       "rates": [
+        8,
+        8.25,
+        8.5
+       ]
+      },
+      {
+       "months": 24,
+       "rates": [
+        8,
+        8.25,
+        8.25
+       ]
+      },
+      {
+       "months": 36,
+       "rates": [
+        8,
+        8.25,
+        8.25
+       ]
+      }
+     ]
+    },
+    {
+     "logo": "",
+     "official": true,
+     "extra": [],
+     "checked": "2026-12-07",
+     "status": "ok",
+     "id": "prime",
+     "name": "Prime Bank",
+     "short": "PB",
+     "srcName": "Prime Bank interest rate sheet (1 Nov 2026)",
+     "url": "https://www.primebank.com.bd/assets/interest-rate/1793515221-Interest_Rate_Conventional_w_e_f_01_NOV_26.pdf",
+     "updated": "2026-11",
+     "minLump": 0,
+     "tenors": [
+      {
+       "months": 3,
+       "rates": [
+        7
+       ]
+      },
+      {
+       "months": 6,
+       "rates": [
+        7.5
+       ]
+      },
+      {
+       "months": 12,
+       "rates": [
+        7.5
+       ]
+      },
+      {
+       "months": 24,
+       "rates": [
+        7.5
+       ]
+      },
+      {
+       "months": 36,
+       "rates": [
+        7.5
+       ]
+      }
+     ],
+     "note": {
+      "en": "Retail Prime Fixed Deposit, any amount. 36 months uses the sheet's '24 months and above' rate. App-only FD products pay more but are not shown.",
+      "bn": "রিটেইল প্রাইম ফিক্সড ডিপোজিট, যেকোনো পরিমাণ। ৩৬ মাসে শিটের ‘২৪ মাস ও তার বেশি’ হার ধরা হয়েছে। অ্যাপ-ভিত্তিক বেশি হারের এফডি দেখানো হয়নি।"
+     }
+    },
+    {
+     "logo": "",
+     "official": true,
+     "extra": [],
+     "checked": "2026-12-07",
+     "status": "ok",
+     "id": "ebl",
+     "name": "Eastern Bank",
+     "short": "EBL",
+     "srcName": "EBL deposit rate sheet (1 Nov 2026)",
+     "url": "https://ebl.com.bd/assets/home/interest/Deposit_Rate_sheet-ED_01_November_2026_EBL_WEB_Version_Final.pdf",
+     "updated": "2026-11",
+     "minLump": null,
+     "tenors": [
+      {
+       "months": 3,
+       "rates": [
+        6.35
+       ]
+      },
+      {
+       "months": 6,
+       "rates": [
+        6.5
+       ]
+      },
+      {
+       "months": 12,
+       "rates": [
+        6.5
+       ]
+      },
+      {
+       "months": 24,
+       "rates": [
+        7.25
+       ]
+      },
+      {
+       "months": 36,
+       "rates": [
+        7.25
+       ]
+      }
+     ],
+     "note": {
+      "en": "Retail FDR, same rate in every amount band.",
+      "bn": "রিটেইল এফডিআর, সব পরিমাণে একই হার।"
+     }
+    },
+    {
+     "logo": "",
+     "official": true,
+     "extra": [],
+     "checked": "2026-12-07",
+     "status": "ok",
+     "id": "mtb",
+     "name": "Mutual Trust Bank",
+     "short": "MTB",
+     "srcName": "MTB interest rates page (retail FDR, 22 Nov 2026)",
+     "url": "https://www.mutualtrustbank.com/interest-rates/",
+     "updated": "2026-11",
+     "minLump": null,
+     "bandEdges": [
+      5000000,
+      10000000
+     ],
+     "tenors": [
+      {
+       "months": 3,
+       "rates": [
+        7.75,
+        8,
+        8
+       ]
+      },
+      {
+       "months": 6,
+       "rates": [
+        8,
+        8,
+        8
+       ]
+      },
+      {
+       "months": 12,
+       "rates": [
+        8,
+        8,
+        8
+       ]
+      },
+      {
+       "months": 24,
+       "rates": [
+        8,
+        8,
+        8
+       ]
+      },
+      {
+       "months": 36,
+       "rates": [
+        8,
+        8,
+        8
+       ]
+      }
+     ],
+     "note": {
+      "en": "These rates are well above several other banks. Please confirm with MTB.",
+      "bn": "হার অন্য কয়েকটি ব্যাংকের চেয়ে বেশ বেশি। MTB থেকে নিশ্চিত হোন।"
+     }
+    },
+    {
+     "logo": "",
+     "official": true,
+     "extra": [],
+     "checked": "2026-12-07",
+     "status": "ok",
+     "id": "basia",
+     "name": "Bank Asia",
+     "short": "BA",
+     "srcName": "Bank Asia interest rates page (deposit sheet 17 Sep 2026)",
+     "url": "https://bankasia-bd.com/other/interestrates",
+     "updated": "2026-09",
+     "minLump": null,
+     "tenors": [
+      {
+       "months": 3,
+       "rates": [
+        7
+       ]
+      },
+      {
+       "months": 6,
+       "rates": [
+        7
+       ]
+      },
+      {
+       "months": 12,
+       "rates": [
+        7.25
+       ]
+      },
+      {
+       "months": 24,
+       "rates": [
+        7.25
+       ]
+      },
+      {
+       "months": 36,
+       "rates": [
+        7.5
+       ]
+      }
+     ],
+     "note": {
+      "en": "General FDR. The page lists 1, 2 and 3 years, used for 12, 24 and 36 months.",
+      "bn": "সাধারণ এফডিআর। পাতায় ১, ২ ও ৩ বছর আছে, তা ১২, ২৪ ও ৩৬ মাসের জন্য ধরা হয়েছে।"
+     }
+    },
+    {
+     "logo": "",
+     "official": true,
+     "extra": [],
+     "checked": "2026-12-07",
+     "status": "needs-check",
+     "id": "dhaka",
+     "name": "Dhaka Bank",
+     "short": "DB",
+     "srcName": "Dhaka Bank deposit rates (7 Apr 2026)",
+     "url": "https://dhakabank.com.bd/wp-content/uploads/2026/04/Rates-of-Deposit-Effective-from-April-07-2026.pdf",
+     "updated": "2026-04",
+     "minLump": 50000,
+     "reason": {
+      "en": "The rate sheet we found is dated 7 April 2026. A newer sheet may exist.",
+      "bn": "আমরা যে শিটটি পেয়েছি তা ৭ এপ্রিল ২০২৬-এর। নতুন শিট থাকতে পারে।"
+     },
+     "tenors": [
+      {
+       "months": 3,
+       "rates": [
+        7.75
+       ]
+      },
+      {
+       "months": 6,
+       "rates": [
+        8.25
+       ]
+      },
+      {
+       "months": 12,
+       "rates": [
+        8.75
+       ]
+      },
+      {
+       "months": 24,
+       "rates": [
+        8.75
+       ]
+      }
+     ]
+    },
+    {
+     "logo": "",
+     "official": true,
+     "extra": [],
+     "checked": "2026-12-07",
+     "status": "needs-check",
+     "id": "onebank",
+     "name": "One Bank",
+     "short": "OB",
+     "srcName": "One Bank deposit rates page (from 3 Nov 2026)",
+     "url": "https://www.onebank.com.bd/home/interest-rates/deposit-rate",
+     "updated": "2026-11",
+     "minLump": null,
+     "bandEdges": [
+      500000,
+      2000000,
+      5000000,
+      10000000
+     ],
+     "reason": {
+      "en": "The page's effective date sits after the list, so it may not apply to every row. Please confirm with the bank.",
+      "bn": "পাতার কার্যকর তারিখ তালিকার পরে আছে, তাই সব সারিতে প্রযোজ্য নাও হতে পারে। ব্যাংক থেকে নিশ্চিত হোন।"
+     },
+     "tenors": [
+      {
+       "months": 3,
+       "rates": [
+        7.75,
+        7.75,
+        8,
+        8,
+        8
+       ]
+      },
+      {
+       "months": 6,
+       "rates": [
+        8,
+        8,
+        8,
+        8.25,
+        8.5
+       ]
+      },
+      {
+       "months": 12,
+       "rates": [
+        8,
+        8,
+        8.5,
+        8.75,
+        9.25
+       ]
+      },
+      {
+       "months": 24,
+       "rates": [
+        8,
+        8,
+        8.5,
+        8.75,
+        9.25
+       ]
+      },
+      {
+       "months": 36,
+       "rates": [
+        8,
+        8,
+        8.5,
+        8.75,
+        9.25
+       ]
+      }
+     ],
+     "note": {
+      "en": "The sheet gives one rate for '1 year and above', used for 12, 24 and 36 months.",
+      "bn": "শিটে ‘১ বছর ও তার বেশি’-র একটি হার আছে, তা ১২, ২৪ ও ৩৬ মাসে ধরা হয়েছে।"
+     }
+    }
+   ]
+  },
+  "isl": {
+   "providers": [
+    {
+     "id": "ibbl",
+     "name": "Islami Bank Bangladesh",
+     "short": "IBBL",
+     "logo": "",
+     "official": true,
+     "srcName": "Islami Bank provisional profit rates w.e.f. 01.01.2026 (PDF)",
+     "url": "https://www.islamibankbd.com/public/assets/profit-rate-main/1775551629_Provisional%20Profit%20rates%20w.e.f.%2001.01.2026.pdf",
+     "updated": "2026-01",
+     "checked": "2026-12-06",
+     "status": "needs-check",
+     "reason": {
+      "en": "A newer table (w.e.f. 01.12.2026) is listed on the bank's site but could not be read yet. These are the 01.01.2026 rates. Profit is expected, not fixed.",
+      "bn": "ব্যাংকের সাইটে নতুন তালিকা (০১.১২.২০২৬ থেকে) আছে, কিন্তু এখনো পড়া যায়নি। এগুলো ০১.০১.২০২৬ এর হার। লাভ আনুমানিক, নির্দিষ্ট নয়।"
+     },
+     "minLump": null,
+     "tenors": [
+      {
+       "months": 3,
+       "rates": [
+        9.5
+       ]
+      },
+      {
+       "months": 6,
+       "rates": [
+        9.8
+       ]
+      },
+      {
+       "months": 12,
+       "rates": [
+        10
+       ]
+      },
+      {
+       "months": 24,
+       "rates": [
+        10.2
+       ]
+      },
+      {
+       "months": 36,
+       "rates": [
+        10.5
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "dps": {
+   "providers": [
+    {
+     "id": "ipdc",
+     "name": "IPDC",
+     "short": "IPDC",
+     "logo": "",
+     "official": true,
+     "srcName": "IPDC rate card for deposit products (PDF)",
+     "url": "https://ipdc.com/assets/ipdc/downloads/forms/retail-deposit-products-rates.pdf",
+     "updated": "2026-12",
+     "checked": "2026-12-06",
+     "status": "ok",
+     "minMonth": 1000,
+     "note": {
+      "en": "IPDC's own maturity table may differ slightly from our estimate. Minimum term 3 years.",
+      "bn": "আইপিডিসির নিজস্ব মেয়াদপূর্তির তালিকা আমাদের হিসাব থেকে সামান্য আলাদা হতে পারে। ন্যূনতম মেয়াদ ৩ বছর।"
+     },
+     "tenors": [
+      {
+       "months": 36,
+       "rates": [
+        9
+       ]
+      },
+      {
+       "months": 48,
+       "rates": [
+        9
+       ]
+      },
+      {
+       "months": 60,
+       "rates": [
+        9
+       ]
+      },
+      {
+       "months": 72,
+       "rates": [
+        9
+       ]
+      },
+      {
+       "months": 84,
+       "rates": [
+        9
+       ]
+      },
+      {
+       "months": 96,
+       "rates": [
+        9
+       ]
+      },
+      {
+       "months": 108,
+       "rates": [
+        9
+       ]
+      },
+      {
+       "months": 120,
+       "rates": [
+        9
+       ]
+      }
+     ]
+    },
+    {
+     "id": "brac",
+     "name": "BRAC Bank",
+     "short": "BRAC",
+     "logo": "",
+     "official": true,
+     "srcName": "BRAC Bank deposit interest rate, ALCO circular 2026/11 (PDF)",
+     "url": "https://brackweb.s3.ap-southeast-1.amazonaws.com/uploads/all/BRAC_Bank_Deposit_Interest_Rate_Effective_from_October_15,_20266acf796d088b7.pdf",
+     "updated": "2026-10",
+     "checked": "2026-12-06",
+     "status": "ok",
+     "minMonth": 500,
+     "tenors": [
+      {
+       "months": 12,
+       "rates": [
+        7
+       ]
+      },
+      {
+       "months": 24,
+       "rates": [
+        7.25
+       ]
+      },
+      {
+       "months": 36,
+       "rates": [
+        7.5
+       ]
+      },
+      {
+       "months": 48,
+       "rates": [
+        7.75
+       ]
+      },
+      {
+       "months": 60,
+       "rates": [
+        8
+       ]
+      },
+      {
+       "months": 72,
+       "rates": [
+        8
+       ]
+      },
+      {
+       "months": 84,
+       "rates": [
+        8
+       ]
+      },
+      {
+       "months": 96,
+       "rates": [
+        8
+       ]
+      },
+      {
+       "months": 108,
+       "rates": [
+        8
+       ]
+      },
+      {
+       "months": 120,
+       "rates": [
+        8.25
+       ]
+      }
+     ]
+    },
+    {
+     "id": "dbbl",
+     "name": "Dutch-Bangla Bank",
+     "short": "DBBL",
+     "logo": "",
+     "official": true,
+     "srcName": "DBBL term deposit page",
+     "url": "https://www.dutchbanglabank.com/depositsadv/term-deposit.html",
+     "updated": null,
+     "checked": "2026-12-06",
+     "status": "ok",
+     "minMonth": 500,
+     "maxMonth": 50000,
+     "note": {
+      "en": "Instalments in multiples of ৳500, up to ৳50,000 a month. Terms: 3, 5, 8 or 10 years.",
+      "bn": "কিস্তি ৫০০ টাকার গুণিতকে, মাসে ৫০,০০০ টাকা পর্যন্ত। মেয়াদ ৩, ৫, ৮ বা ১০ বছর।"
+     },
+     "tenors": [
+      {
+       "months": 36,
+       "rates": [
+        8.5
+       ]
+      },
+      {
+       "months": 60,
+       "rates": [
+        8.5
+       ]
+      },
+      {
+       "months": 96,
+       "rates": [
+        8.5
+       ]
+      },
+      {
+       "months": 120,
+       "rates": [
+        8.5
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sebl",
+     "name": "Southeast Bank",
+     "short": "SEBL",
+     "logo": "",
+     "official": true,
+     "srcName": "Southeast Bank deposit rate list (PDF), Shohoz DPS",
+     "url": "https://www.southeastbank.com.bd/documents/deposit_rates/All_Deposit_list_of_SEBPLC.pdf",
+     "updated": "2026-09",
+     "checked": "2026-12-06",
+     "status": "ok",
+     "minMonth": null,
+     "rateKind": "effective",
+     "note": {
+      "en": "Shohoz DPS. The bank lists effective rates.",
+      "bn": "সহজ ডিপিএস। ব্যাংক কার্যকর হার দিয়েছে।"
+     },
+     "tenors": [
+      {
+       "months": 24,
+       "rates": [
+        9.9248
+       ]
+      },
+      {
+       "months": 36,
+       "rates": [
+        9.3807
+       ]
+      },
+      {
+       "months": 60,
+       "rates": [
+        9.1096
+       ]
+      },
+      {
+       "months": 84,
+       "rates": [
+        8.8391
+       ]
+      },
+      {
+       "months": 120,
+       "rates": [
+        8.5692
+       ]
+      }
+     ]
+    },
+    {
+     "logo": "",
+     "official": true,
+     "extra": [],
+     "checked": "2026-12-07",
+     "status": "ok",
+     "id": "prime",
+     "name": "Prime Bank",
+     "short": "PB",
+     "srcName": "Prime Bank interest rate sheet (1 Nov 2026)",
+     "url": "https://www.primebank.com.bd/assets/interest-rate/1793515221-Interest_Rate_Conventional_w_e_f_01_NOV_26.pdf",
+     "updated": "2026-11",
+     "minMonth": null,
+     "rateKind": "nominal",
+     "tenors": [
+      {
+       "months": 36,
+       "rates": [
+        7.75
+       ]
+      },
+      {
+       "months": 60,
+       "rates": [
+        8
+       ]
+      },
+      {
+       "months": 84,
+       "rates": [
+        8.25
+       ]
+      },
+      {
+       "months": 120,
+       "rates": [
+        8.5
+       ]
+      }
+     ],
+     "note": {
+      "en": "Prime Deposit Premium. The sheet does not say whether the rate is nominal or effective, and gives no minimum instalment.",
+      "bn": "প্রাইম ডিপোজিট প্রিমিয়াম। শিটে হার নমিনাল না ইফেকটিভ তা লেখা নেই, ন্যূনতম কিস্তিও নেই।"
+     }
+    },
+    {
+     "logo": "",
+     "official": true,
+     "extra": [],
+     "checked": "2026-12-07",
+     "status": "ok",
+     "id": "basia",
+     "name": "Bank Asia",
+     "short": "BA",
+     "srcName": "Bank Asia interest rates page (deposit sheet 17 Sep 2026)",
+     "url": "https://bankasia-bd.com/other/interestrates",
+     "updated": "2026-09",
+     "minMonth": null,
+     "rateKind": "nominal",
+     "tenors": [
+      {
+       "months": 36,
+       "rates": [
+        8.25
+       ]
+      },
+      {
+       "months": 60,
+       "rates": [
+        8.25
+       ]
+      },
+      {
+       "months": 84,
+       "rates": [
+        8.25
+       ]
+      },
+      {
+       "months": 120,
+       "rates": [
+        8.25
+       ]
+      }
+     ],
+     "note": {
+      "en": "DPS+. The page does not say whether the rate is nominal or effective, and gives no minimum instalment.",
+      "bn": "DPS+। পাতায় হার নমিনাল না ইফেকটিভ তা লেখা নেই, ন্যূনতম কিস্তিও নেই।"
+     }
+    }
+   ]
+  },
+  "bond": {
+   "providers": [
+    {
+     "id": "bgs",
+     "name": "Bangladesh Bank / dealer banks",
+     "short": "BB",
+     "logo": "",
+     "official": false,
+     "srcName": "Treasury bond yields (broker page)",
+     "url": "https://www.mikasecurities.net/treasury-bond/",
+     "extra": [
+      {
+       "name": "Bangladesh Bank bond guideline (minimum ৳1,00,000)",
+       "url": "https://www.bb.org.bd/investfacility/guidelines_bgtb_eng.pdf"
+      },
+      {
+       "name": "Bill yield report, 30 Aug 2026",
+       "url": "https://tob.news/all-treasury-bill-yields-fall-below-9/"
+      }
+     ],
+     "updated": "2026-10",
+     "checked": "2026-12-06",
+     "status": "ok",
+     "minLump": 100000,
+     "step": 100000,
+     "note": {
+      "en": "The 3-month figure is the 91-day bill yield from 30 Aug 2026. Bond yields are as of 1 Oct 2026. Selling before maturity may give more or less than you paid.",
+      "bn": "৩ মাসের হার ৩০ আগস্ট ২০২৬ এর ৯১ দিনের বিলের ইল্ড। বন্ডের ইল্ড ১ অক্টোবর ২০২৬ এর। মেয়াদের আগে বিক্রি করলে দাম কম-বেশি হতে পারে।"
+     },
+     "tenors": [
+      {
+       "months": 3,
+       "rates": [
+        8.73
+       ]
+      },
+      {
+       "months": 24,
+       "rates": [
+        8.87
+       ]
+      },
+      {
+       "months": 60,
+       "rates": [
+        8.65
+       ]
+      },
+      {
+       "months": 120,
+       "rates": [
+        8.54
+       ]
+      },
+      {
+       "months": 180,
+       "rates": [
+        9.34
+       ]
+      },
+      {
+       "months": 240,
+       "rates": [
+        9.34
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "sukuk": {
+   "providers": [
+    {
+     "id": "bgis",
+     "name": "Bangladesh Bank (BGIS)",
+     "short": "BGIS",
+     "logo": "",
+     "official": false,
+     "srcName": "Financial Express report of the 182-day sukuk auction",
+     "url": "https://thefinancialexpress.com.bd/trade/second-short-term-sukuk-oversubscribed-10-fold-at-tk-303b",
+     "extra": [
+      {
+       "name": "Bangladesh Bank government securities page (minimum ৳10,000)",
+       "url": "https://www.bb.org.bd/en/index.php/financialactivity/govsecmrkt/index"
+      }
+     ],
+     "updated": "2026-12",
+     "checked": "2026-12-06",
+     "status": "ok",
+     "minLump": 10000,
+     "step": 10000,
+     "note": {
+      "en": "182-day sukuk with an annual rental rate of 7.50%. Longer periods assume the same rate. Available only when issued or on the secondary market.",
+      "bn": "১৮২ দিনের সুকুক, বার্ষিক ভাড়ার হার ৭.৫০%। দীর্ঘ সময়ে একই হার ধরা হয়েছে। ইস্যুর সময় বা সেকেন্ডারি বাজারে পাওয়া যায়।"
+     },
+     "tenors": [
+      {
+       "months": 6,
+       "rates": [
+        7.5
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "mf": {
+   "providers": [
+    {
+     "id": "edge",
+     "name": "EDGE",
+     "short": "EDGE",
+     "logo": "",
+     "official": true,
+     "srcName": "EDGE AMC SIP calculator",
+     "url": "https://www.edgeamc.com/tool/sip-calculator",
+     "updated": null,
+     "checked": "2026-12-06",
+     "status": "ok",
+     "minMonth": 1000,
+     "minLump": null,
+     "note": {
+      "en": "One-time minimum is 500 units. Unit price changes daily.",
+      "bn": "এককালীন ন্যূনতম ৫০০ ইউনিট। ইউনিটের দাম প্রতিদিন বদলায়।"
+     }
+    },
+    {
+     "id": "ekush",
+     "name": "Ekush",
+     "short": "EKU",
+     "logo": "",
+     "official": true,
+     "srcName": "Ekush Wealth Management SIP page",
+     "url": "https://ekushwml.com/sip-in-bangladesh?lang=en",
+     "updated": null,
+     "checked": "2026-12-06",
+     "status": "ok",
+     "minMonth": 1000,
+     "minLump": null
+    },
+    {
+     "id": "cwt",
+     "name": "CWT",
+     "short": "CWT",
+     "logo": "",
+     "official": false,
+     "srcName": "Bini SIP guide (third-party)",
+     "url": "https://bini.com.bd/learn/sip-bangladesh",
+     "updated": "2026-10",
+     "checked": "2026-12-06",
+     "status": "ok",
+     "minMonth": 1000,
+     "minLump": null
+    },
+    {
+     "id": "vipb",
+     "name": "VIPB",
+     "short": "VIPB",
+     "logo": "",
+     "official": false,
+     "srcName": "Bini SIP guide (third-party)",
+     "url": "https://bini.com.bd/learn/sip-bangladesh",
+     "updated": "2026-10",
+     "checked": "2026-12-06",
+     "status": "ok",
+     "minMonth": 2000,
+     "minLump": null,
+     "note": {
+      "en": "Two VIPB unit funds do not offer SIP.",
+      "bn": "ভিআইপিবির দুটি ইউনিট ফান্ডে SIP নেই।"
+     }
+    },
+    {
+     "id": "midland",
+     "name": "Midland",
+     "short": "MID",
+     "logo": "",
+     "official": false,
+     "srcName": "Bini SIP guide (third-party)",
+     "url": "https://bini.com.bd/learn/sip-bangladesh",
+     "updated": "2026-10",
+     "checked": "2026-12-06",
+     "status": "ok",
+     "minMonth": 2000,
+     "minLump": null
+    },
+    {
+     "id": "idlc",
+     "name": "IDLC",
+     "short": "IDLC",
+     "logo": "",
+     "official": true,
+     "srcName": "IDLC Asset Management purchase procedures",
+     "url": "https://aml.idlc.com/purchase_and_surrender_procedures.php",
+     "updated": null,
+     "checked": "2026-12-06",
+     "status": "needs-check",
+     "reason": {
+      "en": "IDLC's own page says ৳3,000 a month, but a third-party page says ৳5,000. Please confirm with IDLC.",
+      "bn": "আইডিএলসির নিজস্ব পাতায় মাসে ৩,০০০ টাকা, কিন্তু একটি তৃতীয় পক্ষের পাতায় ৫,০০০ টাকা। আইডিএলসি থেকে নিশ্চিত হোন।"
+     },
+     "minMonth": 3000,
+     "minLump": null
+    },
+    {
+     "id": "ucb",
+     "name": "UCB",
+     "short": "UCB",
+     "logo": "",
+     "official": false,
+     "srcName": "ReturnKoto fund page (third-party)",
+     "url": "https://returnkoto.com/funds/ucb-income-plus-fund",
+     "updated": null,
+     "checked": "2026-12-06",
+     "status": "ok",
+     "minMonth": 5000,
+     "minLump": null
+    }
+   ]
+  }
+ }
+}

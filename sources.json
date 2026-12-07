@@ -1,0 +1,19 @@
+{
+  "_readme": "Each rule reads one figure from one page. 'anchor' is a regex found first in the page text; 'pattern' is searched in the text right after it, and group 1 must be the number. If a rule fails, the site keeps the last figure and shows 'needs check'. Add or fix rules here; no coding needed. 'second' (optional) is another rule key whose value must agree before a big jump is accepted.",
+  "settings": {
+    "maxJumpPoints": 1.5,
+    "normalMin": 3,
+    "normalMax": 15,
+    "stableDays": 7,
+    "inflationMaxJump": 3
+  },
+  "rules": [
+    {"key":"fdr.dbbl.12","product":"fdr","provider":"dbbl","months":12,"url":"https://www.dutchbanglabank.com/depositsadv/term-deposit.html","type":"html","anchor":"12\\s*Months?","pattern":"([0-9]{1,2}\\.[0-9]{1,2})\\s*%","min":1,"max":30,"tested":false},
+    {"key":"fdr.dbbl.3","product":"fdr","provider":"dbbl","months":3,"url":"https://www.dutchbanglabank.com/depositsadv/term-deposit.html","type":"html","anchor":"3\\s*Months?","pattern":"([0-9]{1,2}\\.[0-9]{1,2})\\s*%","min":1,"max":30,"tested":false},
+    {"key":"fdr.ipdc.12","product":"fdr","provider":"ipdc","months":12,"url":"https://ipdc.com/assets/ipdc/downloads/forms/retail-deposit-products-rates.pdf","type":"pdf","anchor":"12\\s*Months?","pattern":"([0-9]{1,2}\\.[0-9]{1,2})","min":1,"max":30,"tested":false},
+    {"key":"fdr.brac.12","product":"fdr","provider":"brac","months":12,"band":0,"url":"https://brackweb.s3.ap-southeast-1.amazonaws.com/uploads/all/BRAC_Bank_Deposit_Interest_Rate_Effective_from_October_15,_20266acf796d088b7.pdf","type":"pdf","anchor":"12\\s*Months?","pattern":"([0-9]{1,2}\\.[0-9]{1,2})","min":1,"max":30,"tested":false},
+    {"key":"fdr.sebl.12","product":"fdr","provider":"sebl","months":12,"band":0,"url":"https://www.southeastbank.com.bd/documents/deposit_rates/All_Deposit_list_of_SEBPLC.pdf","type":"pdf","anchor":"12\\s*Months?","pattern":"([0-9]{1,2}\\.[0-9]{1,2})","min":1,"max":30,"tested":false},
+    {"key":"isl.ibbl.12","product":"isl","provider":"ibbl","months":12,"url":"https://www.islamibankbd.com/public/assets/profit-rate-main/1775551629_Provisional%20Profit%20rates%20w.e.f.%2001.01.2026.pdf","type":"pdf","anchor":"12\\s*Months?","pattern":"([0-9]{1,2}\\.[0-9]{1,2})","min":1,"max":30,"tested":false},
+    {"key":"inflation","target":"inflation","url":"https://orthoneeti.com/rates/","type":"html","anchor":"(?i)inflation","pattern":"([0-9]{1,2}\\.[0-9]{1,2})\\s*%","min":1,"max":25,"tested":false}
+  ]
+}
